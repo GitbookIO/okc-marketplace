@@ -173,6 +173,14 @@
       "category": "Business & Operations"
     },
     {
+      "name": "bigquery",
+      "source": {
+        "source": "local",
+        "path": "./plugins/bigquery"
+      },
+      "category": "Data & Analytics"
+    },
+    {
       "name": "clickhouse",
       "source": {
         "source": "local",
@@ -251,6 +259,14 @@
         "path": "./plugins/honeycomb"
       },
       "category": "Developer Tools"
+    },
+    {
+      "name": "hubspot",
+      "source": {
+        "source": "local",
+        "path": "./plugins/hubspot"
+      },
+      "category": "Business & Operations"
     },
     {
       "name": "huggingface",

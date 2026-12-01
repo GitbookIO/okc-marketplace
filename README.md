@@ -26,6 +26,20 @@ templates/
 
 Plugin paths in the catalog are relative to the repository root.
 
+### Connector credentials
+
+In `mcp.json`, use `${NAME}` for values supplied when installing a connection and
+`${env:NAME}` for secret values supplied by the marketplace administrator. A registered
+OAuth client declares `oauth.client_id` and, for confidential clients, `oauth.client_secret`,
+`oauth.issuer`, and `oauth.token_endpoint`. The client secret must be an environment reference.
+The backend resolves these references when authorizing or refreshing a connection.
+
+The HubSpot and BigQuery manifests list their environment variable names. For the default marketplace,
+provision each Worker binding with the `MARKETPLACE_ENV_` prefix. For example,
+`${env:HUBSPOT_CLIENT_ID}` uses the `MARKETPLACE_ENV_HUBSPOT_CLIENT_ID` binding.
+Register the backend's `/v1/connections/authorize/callback` URL with the OAuth provider for
+each deployment. BigQuery uses a Google web application OAuth client with the BigQuery scope.
+
 ## Templates
 
 - `.gitbook/templates.json` lists the templates people can create a repo from: name, local source path, title, description and icon.

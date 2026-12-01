@@ -1,0 +1,14 @@
+{
+  "name": "bigquery",
+  "description": "Explore BigQuery datasets, inspect table schemas, and run SQL queries.",
+  "author": {
+    "name": "Google Cloud",
+    "url": "https://cloud.google.com/"
+  },
+  "homepage": "https://cloud.google.com/bigquery",
+  "interface": {
+    "displayName": "BigQuery",
+    "shortDescription": "Explore datasets and run SQL queries in BigQuery",
+    "logo": "./assets/logo.png"
+  }
+}
