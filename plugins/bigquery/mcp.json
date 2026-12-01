@@ -4,8 +4,8 @@
       "type": "streamable-http",
       "url": "https://bigquery.googleapis.com/mcp",
       "oauth": {
-        "client_id": "${env:BIGQUERY_MCP_CLIENT_ID}",
-        "client_secret": "${env:BIGQUERY_MCP_CLIENT_SECRET}",
+        "client_id": "${env:BIGQUERY_CLIENT_ID}",
+        "client_secret": "${env:BIGQUERY_CLIENT_SECRET}",
         "issuer": "https://accounts.google.com",
         "token_endpoint": "https://oauth2.googleapis.com/token",
         "scope": "https://www.googleapis.com/auth/bigquery",
