@@ -1,0 +1,14 @@
+{
+  "name": "hubspot",
+  "description": "Search HubSpot CRM records, review sales activity, and update contacts, companies, and deals.",
+  "author": {
+    "name": "HubSpot",
+    "url": "https://www.hubspot.com/"
+  },
+  "homepage": "https://www.hubspot.com/",
+  "interface": {
+    "displayName": "HubSpot",
+    "shortDescription": "Manage CRM records and track sales activity",
+    "logo": "./assets/logo.png"
+  }
+}

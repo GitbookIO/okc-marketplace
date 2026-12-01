@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "hubspot": {
+      "type": "streamable-http",
+      "url": "https://mcp.hubspot.com",
+      "oauth": {
+        "client_id": "bca8e564-4859-44bb-ac38-1315b018875d"
+      }
+    }
+  }
+}

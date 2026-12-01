@@ -253,6 +253,14 @@
       "category": "Developer Tools"
     },
     {
+      "name": "hubspot",
+      "source": {
+        "source": "local",
+        "path": "./plugins/hubspot"
+      },
+      "category": "Business & Operations"
+    },
+    {
       "name": "huggingface",
       "source": {
         "source": "local",
