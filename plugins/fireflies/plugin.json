@@ -1,0 +1,14 @@
+{
+  "name": "fireflies",
+  "description": "Search Fireflies meeting transcripts and summaries to retrieve decisions, action items, and context.",
+  "author": {
+    "name": "Fireflies.ai",
+    "url": "https://fireflies.ai/"
+  },
+  "homepage": "https://fireflies.ai/",
+  "interface": {
+    "displayName": "Fireflies",
+    "shortDescription": "Search meeting transcripts and summaries",
+    "logo": "./assets/logo.png"
+  }
+}

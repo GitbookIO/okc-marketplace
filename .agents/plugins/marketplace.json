@@ -77,6 +77,14 @@
       "category": "Productivity"
     },
     {
+      "name": "fireflies",
+      "source": {
+        "source": "local",
+        "path": "./plugins/fireflies"
+      },
+      "category": "Productivity"
+    },
+    {
       "name": "monday-com",
       "source": {
         "source": "local",

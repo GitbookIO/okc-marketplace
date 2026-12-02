@@ -68,7 +68,7 @@ Each connector trigger polls a read-only tool with the arguments under `on.with`
 - `granola`: Ingest meetings from Granola, which polls your meetings from a fixed date. Set `from_date` to the day you connect it.
 - `fireflies`: Ingest meetings from Fireflies, which polls your latest transcripts.
 
-`granola` is in the marketplace. `fireflies` isn't a marketplace plugin yet, so its workflow waits for it. To use it now, add a connector of your own with that name. Fireflies doesn't sort its results, so it may run the workflow more often than it needs to. Each run skips what it already has.
+`granola` and `fireflies` are in the marketplace. Fireflies doesn't sort its results, so it may run the workflow more often than it needs to. Each run skips what it already has.
 
 Agents don't need a connection of their own here. Any agent you connect to this repo over MCP reads `AGENTS.md`, and saves to `inbox/` on a branch.
 
