@@ -9,8 +9,26 @@ questions:
     title: Where do your support conversations come from?
     hint: Closed support conversations the docs don't answer become docs gaps
     options:
+      - id: intercom
+        label: Intercom
+        icon: intercom
+        files:
+          exclude:
+            - 'workflows/ingest-support-pylon.md'
+            - 'support/mock-*.md'
+            - 'gaps/*.md'
+            - 'digests/*.md'
+      - id: pylon
+        label: Pylon
+        icon: pylon
+        files:
+          exclude:
+            - 'workflows/ingest-support-intercom.md'
+            - 'support/mock-*.md'
+            - 'gaps/*.md'
+            - 'digests/*.md'
       - id: other
-        label: Somewhere else, I'll add them to the inbox
+        label: Something else
         icon: inbox
         files:
           exclude:

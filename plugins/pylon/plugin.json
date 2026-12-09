@@ -1,0 +1,14 @@
+{
+  "name": "pylon",
+  "description": "Search Pylon support issues, messages, and accounts to retrieve customer questions and context.",
+  "author": {
+    "name": "Pylon",
+    "url": "https://www.usepylon.com/"
+  },
+  "homepage": "https://www.usepylon.com/",
+  "interface": {
+    "displayName": "Pylon",
+    "shortDescription": "Search support issues and customer accounts",
+    "logo": "./assets/logo.png"
+  }
+}

@@ -88,7 +88,7 @@ Each connector trigger polls a read-only tool with the arguments under `on.with`
 - `linear`: Ingest issues from Linear, which polls issues by last update.
 - `slack`: Ingest discussions from Slack, which polls one channel. Set `channel_id` to a channel where decisions get made, like `#deals`, and copy the workflow file once for each other channel.
 
-`intercom`, `pylon`, `hubspot` and `slack` aren't marketplace plugins yet, so their workflows wait for them. To use one now, add a connector of your own with that name. `granola`, `fireflies` and `linear` are in the marketplace.
+`hubspot` and `slack` aren't marketplace plugins yet, so their workflows wait for them. To use one now, add a connector of your own with that name. `granola`, `fireflies`, `intercom`, `pylon` and `linear` are in the marketplace.
 
 Fireflies, Intercom and Pylon don't sort their results, so a busy account may run the ingest workflow more often than it needs to. Each run skips what it already has.
 

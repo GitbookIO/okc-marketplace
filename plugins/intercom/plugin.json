@@ -1,0 +1,14 @@
+{
+  "name": "intercom",
+  "description": "Search Intercom conversations, contacts, and help center articles to retrieve customer questions and context.",
+  "author": {
+    "name": "Intercom",
+    "url": "https://www.intercom.com/"
+  },
+  "homepage": "https://www.intercom.com/",
+  "interface": {
+    "displayName": "Intercom",
+    "shortDescription": "Search support conversations and contacts",
+    "logo": "./assets/logo.png"
+  }
+}

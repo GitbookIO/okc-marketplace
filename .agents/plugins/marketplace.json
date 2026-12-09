@@ -301,6 +301,14 @@
       "category": "Developer Tools"
     },
     {
+      "name": "intercom",
+      "source": {
+        "source": "local",
+        "path": "./plugins/intercom"
+      },
+      "category": "Business & Operations"
+    },
+    {
       "name": "logfire",
       "source": {
         "source": "local",
@@ -411,6 +419,14 @@
         "path": "./plugins/prisma"
       },
       "category": "Developer Tools"
+    },
+    {
+      "name": "pylon",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pylon"
+      },
+      "category": "Business & Operations"
     },
     {
       "name": "railway",
