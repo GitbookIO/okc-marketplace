@@ -41,8 +41,26 @@ questions:
     title: Where do your support conversations come from?
     hint: Support conversations feed the customer pages
     options:
+      - id: intercom
+        label: Intercom
+        icon: intercom
+        files:
+          exclude:
+            - 'workflows/ingest-support-pylon.md'
+            - 'support/mock-*.md'
+            - 'customers/*.md'
+            - 'digests/*.md'
+      - id: pylon
+        label: Pylon
+        icon: pylon
+        files:
+          exclude:
+            - 'workflows/ingest-support-intercom.md'
+            - 'support/mock-*.md'
+            - 'customers/*.md'
+            - 'digests/*.md'
       - id: other
-        label: Somewhere else, I'll add them to the inbox
+        label: Something else
         icon: inbox
         files:
           exclude:

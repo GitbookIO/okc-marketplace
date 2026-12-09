@@ -82,7 +82,7 @@ Each connector trigger polls a read-only tool with the arguments under `on.with`
 - `intercom`: Ingest support threads from Intercom, which polls closed conversations.
 - `pylon`: Ingest support threads from Pylon, which polls closed issues.
 
-Neither `intercom` nor `pylon` is a marketplace plugin yet, so their workflows wait for them. To use one now, add a connector of your own with that name.
+`intercom` and `pylon` are in the marketplace.
 
 Neither tool sorts its results, so a busy inbox may run the ingest workflow more often than it needs to. Each run skips conversations it already has.
 
@@ -90,7 +90,7 @@ There's no connection for pull requests. Paste the description of a pull request
 
 ## Starting with your own data
 
-When you create a repo from this template, the app asks where your support conversations come from. Neither Intercom nor Pylon is a marketplace plugin yet, so the answers are Somewhere else, where you add support threads to `inbox/`, and Use example data. Somewhere else leaves out Acme's example support threads, and the docs gaps and digest built from them. Use example data, or skipping the question, keeps them. The reference, guides and changelog always stay, built from the example spec, `api/openapi.yaml`, and pull requests, until you replace them. Guides that cite a left-out gap keep that link until Update guides next rewrites them.
+When you create a repo from this template, the app asks where your support conversations come from. Pick Intercom or Pylon, and its ingest workflow stays. Pick Something else, and you add support threads to `inbox/`. Either way, Acme's example support threads are left out, and so are the docs gaps and digest built from them. Use example data, or skipping the question, keeps them. The reference, guides and changelog always stay, built from the example spec, `api/openapi.yaml`, and pull requests, until you replace them. Guides that cite a left-out gap keep that link until Update guides next rewrites them.
 
 If you start with no example data at all, add your own OpenAPI spec at `api/openapi.yaml` and merge it. Sync reference writes one reference page per operation. Write your first guides in `docs/guides/` with `type: Guide` and the reference pages they use in `endpoints`, or let Update guides draft one when a docs gap reaches three threads. Gaps fill in as support conversations close.
 
