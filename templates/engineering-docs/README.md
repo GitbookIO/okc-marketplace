@@ -88,7 +88,14 @@ Each connector trigger polls a read-only tool with the arguments under `on.with`
 - `sentry`: Ingest incidents from Sentry. Edit `organizationSlug`.
 - `notion`: Ingest specs from Notion. Set `data_source_url` to your specs database.
 
-- `atlassian` isn't a marketplace plugin yet, so the Jira and Confluence workflows wait for it. To use them now, add a connector of your own named `atlassian`.
+### Connecting Atlassian
+
+The `atlassian` plugin connects to Atlassian's hosted MCP server, and each person signs in with their Atlassian account. Before anyone in your company can sign in, an Atlassian organization admin has to allow GitBook Knowledge:
+
+- In [Atlassian Administration](https://admin.atlassian.com/), open your organization, go to the Atlassian MCP server settings and select **Add domain**. Add `https://kc.gitbook.com/**`. Without it, the consent screen says your admin has blocked this domain. An organization can add at most 20 custom domains.
+- If your organization limits access to Atlassian apps by IP address, tool calls fail after a successful sign-in. GitBook Knowledge doesn't call MCP servers from fixed IP addresses yet, so these workflows can't run against an IP-restricted site.
+
+See Atlassian's [MCP server settings](https://support.atlassian.com/security-and-access-policies/docs/control-atlassian-rovo-mcp-server-settings/) for details.
 
 ## Starting with your own data
 

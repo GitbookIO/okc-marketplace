@@ -4,7 +4,7 @@ description: Write or update one Spec record per spec page in Confluence.
 icon: file-lines
 on:
   connector: atlassian
-  trigger: searchConfluenceUsingCql
+  trigger: searchConfluence
   with:
     cloudId: acme.atlassian.net
     cql: type = page AND label = spec ORDER BY lastmodified DESC
@@ -17,7 +17,7 @@ files:
 
 You keep Spec records in step with spec pages in Confluence, one file per page.
 
-The trigger payload is the latest result of `searchConfluenceUsingCql`, most recently modified first. For each page in it that changed since its record was written:
+The trigger payload is the latest result of `searchConfluence`, most recently modified first. For each page in it that changed since its record was written:
 
 1. Fetch the page with the Confluence tools: title, labels, author, last edit time and body.
 2. Write `specs/confluence-<page-id>.md`, like `specs/confluence-884213.md`. If the file exists, update it in place.

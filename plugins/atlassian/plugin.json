@@ -1,0 +1,15 @@
+{
+  "name": "atlassian",
+  "description": "Search and read Confluence pages and Jira issues, and create and update them.",
+  "author": {
+    "name": "Atlassian",
+    "url": "https://www.atlassian.com/"
+  },
+  "homepage": "https://www.atlassian.com/",
+  "interface": {
+    "displayName": "Atlassian",
+    "shortDescription": "Search Confluence pages and Jira issues",
+    "brandColor": "#0052CC",
+    "logo": "./assets/logo.svg"
+  }
+}
