@@ -1,0 +1,19 @@
+# Files that operating systems and editors create beside your own, kept out of Git.
+
+# macOS
+.DS_Store
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Linux
+*~
+.directory
+
+# Editors
+.idea/
+*.swp
+*.swo
