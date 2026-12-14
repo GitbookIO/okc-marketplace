@@ -48,6 +48,17 @@ questions:
             - 'teams/*.md'
             - 'skills/**'
             - 'digests/*.md'
+      - id: jira
+        label: Jira
+        icon: jira
+        files:
+          exclude:
+            - 'workflows/ingest-issues-linear.md'
+            - 'issues/mock-*.md'
+            - 'systems/*.md'
+            - 'teams/*.md'
+            - 'skills/**'
+            - 'digests/*.md'
       - id: other
         label: Something else
         icon: inbox
@@ -103,6 +114,18 @@ questions:
         files:
           exclude:
             - 'workflows/ingest-specs-confluence.md'
+            - 'specs/mock-*.md'
+            - 'systems/*.md'
+            - 'teams/*.md'
+            - 'decisions/*.md'
+            - 'skills/**'
+            - 'digests/*.md'
+      - id: confluence
+        label: Confluence
+        icon: confluence
+        files:
+          exclude:
+            - 'workflows/ingest-specs-notion.md'
             - 'specs/mock-*.md'
             - 'systems/*.md'
             - 'teams/*.md'

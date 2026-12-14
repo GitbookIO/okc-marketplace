@@ -16,7 +16,7 @@ Every run appends one line to `log.md`.
 | [Ingest issues from Jira](ingest-issues-jira.md) | Ingest | `atlassian`, polls `searchJiraIssuesUsingJql` | `issues/` |
 | [Ingest incidents from Sentry](ingest-incidents-sentry.md) | Ingest | `sentry`, polls `search_issues` for resolved issues | `incidents/` |
 | [Ingest specs from Notion](ingest-specs-notion.md) | Ingest | `notion`, polls `notion-query-data-sources` | `specs/` |
-| [Ingest specs from Confluence](ingest-specs-confluence.md) | Ingest | `atlassian`, polls `searchConfluenceUsingCql` | `specs/` |
+| [Ingest specs from Confluence](ingest-specs-confluence.md) | Ingest | `atlassian`, polls `searchConfluence` | `specs/` |
 | [Ingest inbox](ingest-inbox.md) | Ingest | `inbox/**`, any branch | `prs/`, `incidents/`, `specs/` or `discussions/`, then moves the original to `archive/` |
 | [Update systems](update-systems.md) | Refinement | `prs/`, `issues/`, `incidents/` or `specs/` change on `main` | `systems/`, including drift from approved specs, and drafts for new systems |
 | [Update runbooks](update-runbooks.md) | Refinement | `incidents/` change on `main` | `runbooks/` |

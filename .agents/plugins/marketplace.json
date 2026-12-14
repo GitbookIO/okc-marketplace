@@ -53,6 +53,14 @@
       "category": "Productivity"
     },
     {
+      "name": "atlassian",
+      "source": {
+        "source": "local",
+        "path": "./plugins/atlassian"
+      },
+      "category": "Productivity"
+    },
+    {
       "name": "cloudflare",
       "source": {
         "source": "local",
